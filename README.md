@@ -15,14 +15,6 @@
 
 
 
-<br>
-
-
-
-
-
-
-
 <div align="center">
   <a href="https://dreamerol.github.io/MIHAELA-KOSEVA-AI/">
     <img src="https://raw.githubusercontent.com/Dreamerol/Dreamerol/main/ZBOOKS.jpg" alt="BOOKS" width="100%" />
@@ -34,17 +26,7 @@
 
 
 
-
 <br>
-
-<br>
-
-<br>
-
-<br>
-
-
-
 
 
 
@@ -67,21 +49,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 </a>
 
 </div>
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-<br>
 
 
 
